@@ -72,3 +72,4 @@ Migrations/**/sql/
 
 ## Generated JSON files
 appsettings.D
+appsettings.json
