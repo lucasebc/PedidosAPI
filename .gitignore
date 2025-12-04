@@ -1,0 +1,74 @@
+## Ignore build outputs
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## ASP.NET / IIS Express
+*.vspscc
+*.vssscc
+*.dbmdl
+*.dbproj.schemaview
+App_Data/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+*.nuget.props
+*.nuget.targets
+
+## Logs
+*.log
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+.ReSharper*/
+
+## Rider
+.idea/
+
+## Azure
+*.publishsettings
+PublishProfiles/
+
+## Entity Framework tools
+Migrations/**/sql/
+
+## Compiled files
+*.dll
+*.exe
+*.pdb
+*.cache
+*.mdb
+*.svclog
+*.pidb
+
+## User-specific files
+*.userprefs
+
+## Temporary files
+*.tmp
+*.temp
+*.bak
+
+## Dotnet Tools
+**/.store/
+**/.tools/
+**/.dotnet/
+
+## Docker
+**/docker-compose.override.yml
+**/docker-compose.*.yml
+
+## Generated JSON files
+appsettings.D
